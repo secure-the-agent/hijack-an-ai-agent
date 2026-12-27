@@ -1,0 +1,15 @@
+{
+  "name": "hijack-an-ai-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A vulnerable AI agent, the prompt injection attacks that work on it, and a tested fix.",
+  "homepage": "https://securetheagent.com/labs/hijack-an-ai-agent",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "vitest run",
+    "real-model": "node scripts/real-model.ts"
+  },
+  "devDependencies": { "vitest": "^4.1.12" }
+}
